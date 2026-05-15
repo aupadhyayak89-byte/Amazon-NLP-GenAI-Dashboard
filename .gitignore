@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Models
+models/
+
+# Data (optional if large)
+Reviwes.csv
+
+# Streamlit cache
+.streamlit/
