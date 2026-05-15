@@ -12,7 +12,8 @@ venv/
 models/
 
 # Data (optional if large)
-Reviwes.csv
+data/
+*.csv
 
 # Streamlit cache
 .streamlit/
